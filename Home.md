@@ -8,7 +8,7 @@ It holds every widget to be displayed on the user screen.
 > Note: The overlay will **NOT** work if Monster Hunter: World is running on fullscreen, only in windowed or borderless-fullscreen (windowed-fullscreen) modes.
 
 ### Monsters widget
-This widget contains the each monster current health, total health, monster name, weakness and has animation when the monster becomes enraged.
+This widget contains the each monster current health, total health, monster name, monster crown, weakness and has animations when the monster becomes enraged.
 
 ### Specialized tools widget
 Also known as mantles widget, it shows the mantle the player is wearing and it's cooldown/time left.
