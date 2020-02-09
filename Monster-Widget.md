@@ -2,9 +2,12 @@
 
 This widget shows monster current health, total health, size crown, monster name, weaknesses. It can be disabled or enabled at any time.
 
+![Monster widget](https://i.imgur.com/bVB6AHw.png)
+
 ## Widget components
 ### Crown
 If the monster has any size crown, it will be shown by the side of it's name in the overlay. This component **cannot** be disabled.
+![Crowns info](https://i.imgur.com/dNvrHjN.png)
 
 ### Health bar
 As the name says, it shows the monster health. When the monster is enraged, the health bar color will start blinking. This component **cannot** be disabled.
@@ -17,5 +20,3 @@ It's under the monster's health bar, it's shown in the order from most effective
 Animations are played in certain times, they cannot be disabled at the moment
 #### Enrage
 When the monster become enraged, the health bar will start blinking and a red eye will start pulsing next to the monster's name.
-
-![Monster widget](https://i.imgur.com/PEPZ5Ic.png)
