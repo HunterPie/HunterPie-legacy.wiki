@@ -7,7 +7,6 @@ This widget shows monster current health, total health, size crown, monster name
 ## Widget components
 ### Crown
 If the monster has any size crown, it will be shown by the side of it's name in the overlay. This component **cannot** be disabled.
-![Crowns info](https://i.imgur.com/dNvrHjN.png)
 
 ### Health bar
 As the name says, it shows the monster health. When the monster is enraged, the health bar color will start blinking. This component **cannot** be disabled.
