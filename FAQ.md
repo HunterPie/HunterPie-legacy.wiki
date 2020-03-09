@@ -1,5 +1,3 @@
-# FAQ
-
 ### 1 - HunterPie is crashing at startup
 First of all check if you meet all [requirements](https://github.com/Haato3o/HunterPie/wiki#requirements). If you use RivaTuner, there's a bug that makes some applications to crash, so either update RivaTuner to the latest version or make an exception for HunterPie.
 
