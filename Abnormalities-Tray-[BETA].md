@@ -10,7 +10,7 @@ You can see a video demonstration of the new abnormality bar by clicking [here.]
 
 ## Getting started
 First of all, make sure your HunterPie is updated to version 1.0.3.6, in your settings tab scroll down to the Player Buffs section. By default you'll have only one abnormality tray, you can enable/disable it anytime you want by clicking on the switch in the right side of the abnormality tray settings. If you want more than one bar, click on the [+] icon, you can have up to 5 buff trays at once.
->**Note:** After adding more trays, you **MUST** to either restart HunterPie, otherwise it won't show your newly created trays.
+>**Note:** After adding more trays, you **MUST** restart HunterPie, otherwise it won't show your newly created trays.
 
 ![Abnormalities settings section](https://i.gyazo.com/b17794470357f0cf1c8cfc3947851c4e.png)
 
