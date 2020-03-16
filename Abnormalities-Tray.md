@@ -22,6 +22,9 @@ After clicking on the cog icon, a new window will open. You can choose which abn
 
 ![selecting abnormalities gif](https://i.gyazo.com/d8252443142a8107ea3a903f010a62e9.gif)
 
+## Timers
+![Default timer text format](https://i.gyazo.com/1b051cdbc974070b4170265ea224b21d.gif)
+
 ## Orientation & Max size
 When you enter design mode you can resize the buff tray like you resize a normal window. Resizing the widget will also set its max width (if your tray is horizontally alligned) or the max height (if it's vertically alligned). When the abnormality tray reaches that max size, it will start a new column or a new row to add the new abnormalities in.
 
