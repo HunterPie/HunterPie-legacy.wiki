@@ -2,3 +2,6 @@
   - [Requirements](https://github.com/Haato3o/HunterPie/wiki#requirements)
   - [How to install](https://github.com/Haato3o/HunterPie/wiki#how-to-install)
   - [FAQ](https://github.com/Haato3o/HunterPie/wiki/FAQ)
+- Overlay
+  - [Monsters Widget](https://github.com/Haato3o/HunterPie/wiki/Monster-Widget)
+  - [Abnormalities Widget](https://github.com/Haato3o/HunterPie/wiki/Abnormalities-Tray)
