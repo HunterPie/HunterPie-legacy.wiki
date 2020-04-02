@@ -2,6 +2,19 @@ HunterPie supports different languages, if you want to make your own localizatio
 
 You can see which languages HunterPie currently supports [here](https://github.com/Haato3o/HunterPie/tree/master/HunterPie/Languages).
 
+### Supported Languages
+- [German](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/de-de.xml)
+- [English](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/en-us.xml)
+- [Spanish](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/es-es.xml)
+- [French](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/fr-fr.xml)
+- [Italian](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/ita-it.xml)
+- [Japanese](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/jp-jp.xml)
+- [Korean](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/ko-kr.xml)
+- [Portuguese (Brazilian)](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/pt-br.xml)
+- [Russian](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/ru-ru.xml)
+- [Simplified Chinese](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/zh-cn.xml)
+- [Traditional Chinese](https://github.com/Haato3o/HunterPie/blob/master/HunterPie/Languages/zh-tw.xml)
+
 ### Getting Started
 
 #### Requirements
