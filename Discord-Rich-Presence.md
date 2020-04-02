@@ -23,5 +23,6 @@ When the player is in a zone with monsters, the rich presence will be updated wi
 ### Join Requests
 
 Other players with HunterPie can request to join your session directly from Discord! HunterPie will also display a request confirmation so you can accept the person without having to Alt+Tab to your Discord.
+> **NOTE:** Due to how the "Ask To Join" Discord feature works, the person requesting to join the session **MUST** have HunterPie since it handles both `OnJoinRequest` and `OnJoin` events sent by Discord.
 
 ![Request confirmation](https://cdn.discordapp.com/attachments/629774066819268618/694747685000839218/d8224f0efe.png)
