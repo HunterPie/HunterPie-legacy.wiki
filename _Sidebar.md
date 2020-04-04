@@ -8,3 +8,4 @@
   - [Abnormalities Widget](https://github.com/Haato3o/HunterPie/wiki/Abnormalities-Tray)
 - HunterPie
   - [Localization](https://github.com/Haato3o/HunterPie/wiki/Localization)
+  - [Debug](https://github.com/Haato3o/HunterPie/wiki/Debug)
