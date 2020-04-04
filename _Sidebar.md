@@ -5,6 +5,7 @@
   - [FAQ](https://github.com/Haato3o/HunterPie/wiki/FAQ)
 - Overlay
   - [Monsters Widget](https://github.com/Haato3o/HunterPie/wiki/Monster-Widget)
+  - [Harvest Box Widget](https://github.com/Haato3o/HunterPie/wiki/Harvest-Box-Widget)
   - [Abnormalities Widget](https://github.com/Haato3o/HunterPie/wiki/Abnormalities-Tray)
 - HunterPie
   - [Localization](https://github.com/Haato3o/HunterPie/wiki/Localization)
