@@ -10,3 +10,4 @@
 - HunterPie
   - [Localization](https://github.com/Haato3o/HunterPie/wiki/Localization)
   - [Debug](https://github.com/Haato3o/HunterPie/wiki/Debug)
+  - [Theme](https://github.com/Haato3o/HunterPie/wiki/Themes)
