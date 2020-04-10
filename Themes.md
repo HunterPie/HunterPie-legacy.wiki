@@ -115,6 +115,11 @@ You can also use images as brushes, so if you have a texture that you want to us
     - **Uniform -** Will resize the image uniformly without deforming the image.
     - **UniformToFill -** This option will resize the image uniformly without deforming the image, but increasing it's size based on the widest side of the box.
 
+```xml
+    <ImageBrush x:Key="OVERLAY_MONSTER_HEALTH_BAR_COLOR" ImageSource="pack://siteoforigin:,,,/Themes/MyImageName.png" Stretch="None"/>
+
+```
+
 
 ### Radial Gradient Brush
 
