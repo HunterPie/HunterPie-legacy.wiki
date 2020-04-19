@@ -11,3 +11,7 @@
   - [Localization](https://github.com/Haato3o/HunterPie/wiki/Localization)
   - [Debug](https://github.com/Haato3o/HunterPie/wiki/Debug)
   - [Theme](https://github.com/Haato3o/HunterPie/wiki/Themes)
+- Updates
+  - [v1.0.3.87](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.87)
+  - [v1.0.3.86](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.86)
+  - [v1.0.3.85](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.85)
