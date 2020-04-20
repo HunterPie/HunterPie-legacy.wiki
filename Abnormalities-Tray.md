@@ -4,6 +4,7 @@ On HunterPie update 1.0.3.6, a new widget was added, the abnormalities tray! It 
 - Elements debuffs;
 - Palico orchestra buffs;
 - Consumables;
+- Gear & Specialized Tools;
 
 ## Demonstration
 You can see a video demonstration of the new abnormality bar by clicking [here.](https://www.youtube.com/watch?v=jOBz90xFmCk)
