@@ -9,7 +9,7 @@ This widget has a few features to help you keep track of passive activities in M
 
 This component shows all the information about your in-game Harvest Box, fertilizers, warns you when they are about to expire.
 
-![Demonstration-HarvestBox](https://i.gyazo.com/ce5a5375392d25bf4e008cb5f6e717e3.gif)
+![Demonstration-HarvestBox](https://media.discordapp.net/attachments/402557384209203200/701821689272598548/unknown.png)
 
 #### Steamfuel Tracker
 
@@ -37,4 +37,6 @@ It shows how many quests until your Tailraiders are back from their expedition, 
 
 ### Compact Mode
 
-TODO
+HunterPie v1.0.3.88 introduced the compact mode, it still shows all the information the normal mode does but takes way less space. To enable compact mode go to your HunterPie settings and click on the "Enable Compact Mode" option.
+
+![Demonstration-CompactMode](https://media.discordapp.net/attachments/402557384209203200/701821850019299368/unknown.png)
