@@ -14,6 +14,7 @@
 <details><summary>Updates</summary>
 <p>
 
+- [v1.0.3.89](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.89)
 - [v1.0.3.88](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.88)
 - [v1.0.3.87](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.87)
 - [v1.0.3.86](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.86)
