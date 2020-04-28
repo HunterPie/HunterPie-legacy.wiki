@@ -7,8 +7,8 @@ If you use RivaTuner make sure to update it to the latest version, it has a bug 
 
 Due to how HunterPie works, I have to map all static addresses manually, so it usually takes ~1 to 2 hours after a new Monster Hunter World patch hits for everything to work properly again. Also, always make sure auto-update is enabled when we get a new MHW version so HunterPie can always get the latest map version.
 
-### Can I translate HunterPie's interface or only the names of monsters/mantles/weapons?
-HunterPie isn't fully translatable yet, but I'll start working on it soon! Feel free to translate the current strings to whatever language you speak, I'll let all translators know when HunterPie becomes 100% translatable! You can read more more about localizations [**here**](https://github.com/Haato3o/HunterPie/wiki/Localization).
+### Can I translate HunterPie's interface?
+Yes! Just make sure to read [**this**](https://github.com/Haato3o/HunterPie/wiki/Localization) so you know how to get started.
 
 ## Overlay
 
@@ -22,7 +22,7 @@ DirectX 12 does let you see the overlay even when the game is in fullscreen mode
 
 ### My damage meter is not working
 
-The game doesn't store player's damage in memory when you're in offline mode, in expedition/guiding lands or in certain quests (e.g: Zorah Magdaros's quest). It also doesn't store damages that your party have done to monsters that aren't part of your quest objective.
+The game doesn't store player's damage in memory when you're in offline mode, in expedition/guiding lands or in certain quests (e.g: Zorah Magdaros's and Kulve Taroth's quest). It also doesn't store damages that your party have done to monsters that aren't part of your quest objective.
 
 ### I'm getting FPS issues
 
@@ -30,6 +30,7 @@ HunterPie also has a couple of settings to decrease resources usage:
 - **Disable hardware acceleration:** Disabling hardware acceleration will make HunterPie use your CPU to render everything, removing the stress on your graphics card. This option will make everything smoother for some computers at cost of a little bit more of CPU.
 - **Decrease animations framerate:** HunterPie is really animation heavy, so decreasing the animation framerate will make it use less resources.
 - **Disable widgets that you don't want:** Disabling widgets that you don't want will make HunterPie have less stuff to render.
+- **Reduce scan delay:** The scan delay is the time the scanner will wait to scan the memory again, making the number low will make the memory scanner read the game's memory more frequently, which means it will use more CPU. Increase the delay to decrease CPU usage at cost of accuracy.
 > **Attention:** If you use GSync/FreeSync there's nothing I can do for now, [**that's a known issue for WPF**](https://github.com/dotnet/wpf/issues/2294) (HunterPie's UI framework) and is still in the to-be-fixed list in WPF's official GitHub.
 
 
