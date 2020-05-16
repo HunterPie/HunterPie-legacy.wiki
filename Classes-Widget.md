@@ -6,6 +6,9 @@ It's a widget that shows the information about your current equipped weapon.
 # Which weapons are supported?
 Since it's a widget that is still in development, some weapons are not supported yet, but they are going to be added eventually. Right now the following classes are supported:
 
+## Class Widget Settings
+Each class has it's own separate setting, so if you want to place this widget for Charge Blade in (x, y) and for Insect Glaive in (x2, y2) you can! Use the Design Mode to rescale and move this widget. You can also disable them separately in your `HunterPie > Settings > Classes`.
+
 - [Gun Lance](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#gun-lance);
 - [Switch Axe](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#switch-axe);
 - [Charge Blade](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#charge-blade);
