@@ -7,6 +7,7 @@
   - [Monsters Widget](https://github.com/Haato3o/HunterPie/wiki/Monster-Widget)
   - [Harvest Box Widget](https://github.com/Haato3o/HunterPie/wiki/Harvest-Box-Widget)
   - [Abnormalities Widget](https://github.com/Haato3o/HunterPie/wiki/Abnormalities-Tray)
+  - [Classes Widget](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget)
 - HunterPie
   - [Localization](https://github.com/Haato3o/HunterPie/wiki/Localization)
   - [Debug](https://github.com/Haato3o/HunterPie/wiki/Debug)
