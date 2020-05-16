@@ -6,10 +6,10 @@ It's a widget that shows the information about your current equipped weapon.
 # Which weapons are supported?
 Since it's a widget that is still in development, some weapons are not supported yet, but they are going to be added eventually. Right now the following classes are supported:
 
-- Gun Lance;
-- Switch Axe;
-- Charge Blade;
-- Insect Glaive;
+- [Gun Lance](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#gun-lance);
+- [Switch Axe](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#switch-axe);
+- [Charge Blade](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#charge-blade);
+- [Insect Glaive](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#insect-glaive);
 
 ## Gun Lance
 - **Features:**
@@ -47,3 +47,4 @@ Since it's a widget that is still in development, some weapons are not supported
   - **Charged Kinsect timer:** It's represented by the biggest diamond, the icon changes depending on the charge type.
   - **Red, White, Orange buff timers:** They're the smallest diamonds, when they're inactive the border stops glowing.
   - **Kinsect Stamina:** It's the bar under the smallest diamonds.
+![insectGlaiveWidgetExample](https://cdn.discordapp.com/attachments/402557384209203200/711302251993628744/unknown.png)
