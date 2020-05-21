@@ -30,7 +30,7 @@ Each class has it's own separate setting, so if you want to place this widget fo
   - **Sword inner gauge:** It's displayed by the right diamond.
   - **Safi'jiiva health regen. hit counter:** It's represented by the diamond with the Safi'jiiva skill icon, it shows how many hits until you actiave the health regeneration.
   - **Sword Charge:** It's represented by the left diamond, it displays the charge percentage and when the Switch Axe is fully charged a timer will start.
- > **Note:** The timer takes longer to countdown when using the Focus set skill. That's just how the game works, but should now be an issue when playing.
+ > **Note:** The timer takes longer to countdown and always start from 45 when using the Power Prolonger set skill. That's just how the game works, but should not be an issue when playing.
 
 ![switchAxeWidgetExample](https://cdn.discordapp.com/attachments/402557384209203200/711303655470661652/unknown.png)
 
@@ -50,4 +50,5 @@ Each class has it's own separate setting, so if you want to place this widget fo
   - **Charged Kinsect timer:** It's represented by the biggest diamond, the icon changes depending on the charge type.
   - **Red, White, Orange buff timers:** They're the smallest diamonds, when they're inactive the border stops glowing.
   - **Kinsect Stamina:** It's the bar under the smallest diamonds.
+
 ![insectGlaiveWidgetExample](https://cdn.discordapp.com/attachments/402557384209203200/711302251993628744/unknown.png)
