@@ -17,7 +17,7 @@ No. It only tracks the basic information of your character, you can see the info
 ```
 
 ## How is the data exported?
-The data is exported as a `json` file. So you can easily parse it to integrate the information with your Twitch Bot commands.
+The data is exported to a `json` file named `PlayerData.json` inside the DataExport folder. So you can easily parse it to integrate the information with your Twitch Bot commands.
 Example of an exported data:
 ```json
 {
