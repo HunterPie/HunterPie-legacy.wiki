@@ -9,6 +9,7 @@
   - [Abnormalities Widget](https://github.com/Haato3o/HunterPie/wiki/Abnormalities-Tray)
   - [Classes Widget](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget)
 - HunterPie
+  - [Player Data Exporter](https://github.com/Haato3o/HunterPie/wiki/Player-Data-Exporter)
   - [Localization](https://github.com/Haato3o/HunterPie/wiki/Localization)
   - [Debug](https://github.com/Haato3o/HunterPie/wiki/Debug)
   - [Theme](https://github.com/Haato3o/HunterPie/wiki/Themes)
