@@ -14,7 +14,7 @@
   - [Theme](https://github.com/Haato3o/HunterPie/wiki/Themes)
 <details><summary>Updates</summary>
 <p>
-
+- [v1.0.3.92](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.92)
 - [v1.0.3.91](https://github.com/Haato3o/HunterPie/wiki/1.0.3.91)
 - [v1.0.3.90](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.90)
 - [v1.0.3.89](https://github.com/Haato3o/HunterPie/wiki/v1.0.3.89)
