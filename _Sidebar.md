@@ -8,6 +8,7 @@
   - [Harvest Box Widget](https://github.com/Haato3o/HunterPie/wiki/Harvest-Box-Widget)
   - [Abnormalities Widget](https://github.com/Haato3o/HunterPie/wiki/Abnormalities-Tray)
   - [Classes Widget](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget)
+  - [Damage Meter Widget](https://github.com/Haato3o/HunterPie/wiki/Damage-Meter-Widget)
 - HunterPie
   - [Player Data Exporter](https://github.com/Haato3o/HunterPie/wiki/Player-Data-Exporter)
   - [Localization](https://github.com/Haato3o/HunterPie/wiki/Localization)
