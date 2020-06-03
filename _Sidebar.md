@@ -13,6 +13,10 @@
   - [Localization](https://github.com/Haato3o/HunterPie/wiki/Localization)
   - [Debug](https://github.com/Haato3o/HunterPie/wiki/Debug)
   - [Theme](https://github.com/Haato3o/HunterPie/wiki/Themes)
+- Integrations
+  - [Discord Rich Presence](https://github.com/Haato3o/HunterPie/wiki/Discord-Rich-Presence)
+  - [Honey Hunters World](https://github.com/Haato3o/HunterPie/wiki/Honey-Hunters-World-Build-Exporter)
+
 <details><summary>Updates</summary>
 <p>
 
