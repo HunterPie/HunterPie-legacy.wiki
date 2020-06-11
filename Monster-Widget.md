@@ -22,7 +22,10 @@ This mode is basically a boss bar, it is always centrelized and it's width is hi
 It's similar to the first mode, but it hides the monster that haven't been damaged after 15 seconds.
 
 ## Targetting a monster
-If you have the ***Only show target*** mode enabled, you need to manually open your in-game map and pin the monster you want. However, quests do that automatically for you, so you only need to manually pin your target when you're in expeditions/Guiding Lands.
+- **Using the map pin (default):** Open your map, and pin the monster you're hunting. Sometimes the game does it automatically for you when you're in a mission and already found the monster.
+- **Using the in-game lockon:** You can enable this option in your HunterPie settings, make sure you have the following settings in your game for a better experience on targetting monsters:
+
+![options](https://cdn.discordapp.com/attachments/678286885059166228/718120460856066098/unknown.png)
 
 ## Features
 - **Enrage:** The Monster Widget now has a better enrage animation, the whole bar and the monster icon will start blinking red and a timer will be shown under the icon, the timer shows when the enrage is going to end.
