@@ -9,6 +9,7 @@ Since it's a widget that is still in development, some weapons are not supported
 ## Class Widget Settings
 Each class has it's own separate setting, so if you want to place this widget for Charge Blade in (x, y) and for Insect Glaive in (x2, y2) you can! Use the Design Mode to rescale and move this widget. You can also disable them separately in your `HunterPie > Settings > Classes`.
 
+- [Dual Blades](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#dual-blades);
 - [Long Sword](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#long-sword);
 - [Gun Lance](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#gun-lance);
 - [Hammer](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#hammer)
@@ -16,6 +17,14 @@ Each class has it's own separate setting, so if you want to place this widget fo
 - [Charge Blade](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#charge-blade);
 - [Insect Glaive](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#insect-glaive);
 - [Bow](https://github.com/Haato3o/HunterPie/wiki/Classes-Widget#bow);
+
+## Dual Blades
+- **Features:**
+  - **Demon Gauge:** Represented by the sword gauge, it also has a blinking animation when the gauge is decreasing.
+  - **Demon Mode Indicator** The dual blades icon indicates whether your Demon Mode is on.
+  - **Safi'jiiva health regen. hit counter:** It's represented by the diamond with the Safi'jiiva skill icon, it shows how many hits until you actiave the health regeneration.
+
+![dualBladesWidgetExample](https://cdn.discordapp.com/attachments/402557384209203200/721088634459258991/unknown.png)
 
 ## Long Sword
 - **Features:**
